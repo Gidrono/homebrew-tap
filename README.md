@@ -14,7 +14,7 @@ Using the full `gidrono/tap/<name>` form taps the repo and trusts the cask autom
 
 | Cask | Description |
 | --- | --- |
-| [`peiltrail`](https://github.com/Gidrono/PeilTrail) (formerly `paletrail`) | Trail of pixel squares behind the cursor while holding ⌘, in 8 colour palettes (GitHub, Earthy, Sunset, Fire, Ocean, Forest, Neon, Pastel) |
+| [`peiltrail`](https://github.com/Gidrono/PeilTrail) (formerly `paletrail`) | Trail of pixel squares behind the cursor while holding ⌘, in 23 colour palettes (Classic, Earthy, Sunset, Fire, Ocean, Forest, Neon, Pastel, Aurora, Midnight, Candy, Sakura, Citrus, Berry, Frost, Cyber, Matcha, Mirage, Vapor, Mono, Honey, Toxic, Twilight) |
 
 ## Updating a cask
 
