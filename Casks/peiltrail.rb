@@ -1,10 +1,10 @@
 cask "peiltrail" do
-  version "0.3.0"
-  sha256 "b0979eea9caa256db2a8e04986bd9f8ebabc1acec6875ca0e1a51faab6edc5fd"
+  version "0.4.0"
+  sha256 "9ef55344ab6f415fac2c5acebaf0eb33bc9a6a28026d9a28c5ba7cc51abc2cdb"
 
   url "https://github.com/Gidrono/PeilTrail/releases/download/v#{version}/PeilTrail.zip"
   name "PeilTrail"
-  desc "Pixel-square cursor trail with 23 colour palettes, shown while holding Cmd"
+  desc "Pixel-square cursor trail with colour palettes, shown while holding Cmd"
   homepage "https://github.com/Gidrono/PeilTrail"
 
   livecheck do
